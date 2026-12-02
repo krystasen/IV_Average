@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+validation/
+release/
+dist/
+build/
+tools/
+state/
+exports/
+outputs/
+*.exe
+*.dll
+*.dll.a
+*.zip
+*.tdms
+*.sqlite3*
+*.spec
